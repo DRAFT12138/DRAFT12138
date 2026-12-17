@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="24" viewBox="0 0 110 24">
+  <title>CVPR 2024</title>
+  <rect x=".5" y=".5" width="109" height="23" rx="6" fill="#12233d" stroke="#38516b"/>
+  <path d="M9 12l4-4 4 4-4 4z" fill="#62e9d2"/>
+  <g font-family="Arial,'Liberation Sans',sans-serif" font-size="13" font-weight="bold">
+    <text x="23" y="16.6" letter-spacing=".3" fill="#f4f8ff">CVPR</text>
+    <text x="70" y="16.6" fill="#75e1dd">2024</text>
+  </g>
+</svg>
